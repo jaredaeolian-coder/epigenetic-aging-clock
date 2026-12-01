@@ -1,0 +1,17 @@
+loading...
+loaded in 50.6s
+dnam shape: (473034, 656) dtype: float64
+metadata columns: ['age', 'sex', 'ethnicity', 'tissue']
+            age  sex             ethnicity       tissue
+id                                                     
+GSM989827  67.0    0  Caucasian - European  whole blood
+GSM989828  89.0    0  Caucasian - European  whole blood
+GSM989829  66.0    0  Caucasian - European  whole blood
+age: n=656 min=19.0 max=101.0 mean=64.04 nan=0
+sex: {0: 338, 1: 318}
+missing fraction: 0.00000
+cached pickles
+Horvathv1 {'n': 656, 'MAE': 4.771, 'R2': 0.8157, 'pearson_r': 0.9183, 'clock_CpGs': 353, 'seconds': 19.3}
+Hannum {'n': 656, 'MAE': 5.512, 'R2': 0.7879, 'pearson_r': 0.9461, 'clock_CpGs': 71, 'seconds': 17.3}
+PhenoAge {'n': 656, 'MAE': 9.042, 'R2': 0.4364, 'pearson_r': 0.8521, 'clock_CpGs': 514, 'seconds': 14.4}
+DONE {"Horvathv1": {"n": 656, "MAE": 4.771, "R2": 0.8157, "pearson_r": 0.9183, "clock_CpGs": 353, "seconds": 19.3}, "Hannum": {"n": 656, "MAE": 5.512, "R2": 0.7879, "pearson_r": 0.9461, "clock_CpGs": 71, "seconds": 17.3}, "PhenoAge": {"n": 656, "MAE": 9.042, "R2": 0.4364, "pearson_r": 0.8521, "clock_CpGs": 514, "seconds": 14.4}}

@@ -1,0 +1,28 @@
+{
+  "n_train": 524,
+  "n_test": 132,
+  "n_cpg_total": 473034,
+  "n_cpg_selected": 2000,
+  "clean_test": {
+    "MAE": 3.462,
+    "R2": 0.9158,
+    "pearson_r": 0.9587
+  },
+  "l1_ratio": 0.1,
+  "alpha": 0.40737721400199206,
+  "n_nonzero_weights": 971,
+  "mean_predictor_baseline_MAE": 13.448,
+  "shuffle_negative_control": {
+    "MAE": 13.587,
+    "R2": -0.0715,
+    "pearson_r": 0.0434
+  },
+  "leakage_demo_all_data_selection": {
+    "MAE": 3.432,
+    "R2": 0.9163,
+    "pearson_r": 0.9588
+  },
+  "leak_optimism_years": 0.03,
+  "gate_MAE_lt8_R2_gt0p6": true,
+  "seconds": 155.7
+}

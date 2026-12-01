@@ -1,0 +1,158 @@
+{
+  "oof_overall": {
+    "MAE": 3.237,
+    "R2": 0.9012,
+    "pearson_r": 0.9493
+  },
+  "oof_regression_slope": 0.8986,
+  "corr_diff_age": -0.3225,
+  "corr_resid_age": -0.0,
+  "gate_resid_decorrelated": true,
+  "sex_test_resid": {
+    "measure": "accel_resid",
+    "female": {
+      "n": 338,
+      "mean": -0.278,
+      "sd": 4.037
+    },
+    "male": {
+      "n": 318,
+      "mean": 0.295,
+      "sd": 4.716
+    },
+    "mean_diff_male_minus_female": 0.573,
+    "welch_t": -1.668,
+    "welch_p": 0.0957575460912126,
+    "mannwhitney_U": 48966.0,
+    "mannwhitney_p": 0.04900039872162014
+  },
+  "sex_test_diff": {
+    "measure": "accel_diff",
+    "female": {
+      "n": 338,
+      "mean": -0.318,
+      "sd": 4.387
+    },
+    "male": {
+      "n": 318,
+      "mean": 0.365,
+      "sd": 4.863
+    },
+    "mean_diff_male_minus_female": 0.682,
+    "welch_t": -1.883,
+    "welch_p": 0.06010838179511425,
+    "mannwhitney_U": 49019.0,
+    "mannwhitney_p": 0.051565890789280595
+  },
+  "model_comparison": [
+    {
+      "model": "ElasticNet (ours)",
+      "MAE": 3.462,
+      "R2": 0.9158,
+      "pearson_r": 0.9587,
+      "features_used": 971,
+      "fit_seconds": 54.3
+    },
+    {
+      "model": "Ridge",
+      "MAE": 3.399,
+      "R2": 0.9186,
+      "pearson_r": 0.9605,
+      "features_used": 2000,
+      "fit_seconds": 0.3,
+      "alpha": 316.22776601683796
+    },
+    {
+      "model": "LightGBM",
+      "MAE": 4.37,
+      "R2": 0.8743,
+      "pearson_r": 0.9398,
+      "features_used": 1983,
+      "fit_seconds": 12.1
+    }
+  ],
+  "enet_refit_matches_phase2": true,
+  "top10_cpgs": [
+    {
+      "cpg": "cg27015931",
+      "weight_effective": -14.068405267756662,
+      "corr_train": -0.494192817881874,
+      "in_Horvathv1": true,
+      "in_Hannum": false,
+      "in_PhenoAge": true
+    },
+    {
+      "cpg": "cg08097417",
+      "weight_effective": 11.225741667767167,
+      "corr_train": 0.6163472721708402,
+      "in_Horvathv1": false,
+      "in_Hannum": true,
+      "in_PhenoAge": false
+    },
+    {
+      "cpg": "cg07171111",
+      "weight_effective": 10.91288863278065,
+      "corr_train": 0.4488199008887374,
+      "in_Horvathv1": false,
+      "in_Hannum": false,
+      "in_PhenoAge": false
+    },
+    {
+      "cpg": "cg04411841",
+      "weight_effective": -10.270371518891396,
+      "corr_train": -0.4141163554042377,
+      "in_Horvathv1": false,
+      "in_Hannum": false,
+      "in_PhenoAge": false
+    },
+    {
+      "cpg": "cg01877778",
+      "weight_effective": 9.438455268291158,
+      "corr_train": 0.4327246297502164,
+      "in_Horvathv1": false,
+      "in_Hannum": false,
+      "in_PhenoAge": false
+    },
+    {
+      "cpg": "cg03399905",
+      "weight_effective": 9.429907477433986,
+      "corr_train": 0.4934111344973169,
+      "in_Horvathv1": false,
+      "in_Hannum": true,
+      "in_PhenoAge": false
+    },
+    {
+      "cpg": "cg07073120",
+      "weight_effective": -8.771185901596127,
+      "corr_train": -0.4187714554949058,
+      "in_Horvathv1": false,
+      "in_Hannum": false,
+      "in_PhenoAge": false
+    },
+    {
+      "cpg": "cg21186299",
+      "weight_effective": 8.72339392852964,
+      "corr_train": 0.4421877481313624,
+      "in_Horvathv1": false,
+      "in_Hannum": false,
+      "in_PhenoAge": false
+    },
+    {
+      "cpg": "cg06493994",
+      "weight_effective": 7.770033815460004,
+      "corr_train": 0.5677071110506562,
+      "in_Horvathv1": true,
+      "in_Hannum": true,
+      "in_PhenoAge": true
+    },
+    {
+      "cpg": "cg01348004",
+      "weight_effective": 7.7210695001839,
+      "corr_train": 0.4196222590768689,
+      "in_Horvathv1": false,
+      "in_Hannum": false,
+      "in_PhenoAge": false
+    }
+  ],
+  "seconds": 360.1
+}
